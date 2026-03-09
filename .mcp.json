@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "utf8": {
+      "command": "/usr/local/bin/utf8",
+      "args": []
+    }
+  }
+}

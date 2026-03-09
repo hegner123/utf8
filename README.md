@@ -9,3 +9,10 @@ TODO
 ## Usage
 
 TODO
+
+## Platform Support
+
+- macOS
+- Linux
+
+Windows is not supported.
